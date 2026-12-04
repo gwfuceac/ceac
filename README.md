@@ -50,7 +50,7 @@ taskflow/
 
 🚀 Instalación y uso local
 # 1. Clona el repositorio
-git clone https://github.com/TU_USUARIO/taskflow.git
+git clone https://github.com/gwfuceac/taskflow.git
 cd taskflow
 
 # 2. Ábrelo en tu navegador
@@ -91,7 +91,7 @@ Drag & drop: se usa la API nativa de HTML5 (draggable + eventos dragstart/dragov
  Sincronización multi-dispositivo (IndexedDB + backend opcional)
  Tests unitarios de la lógica de estado con Vitest
 👤 Autoría
-Desarrollado por [Tu Nombre] · @tu-usuario
+Desarrollado por @gwfuceac
 
 Licencia: MIT
 
